@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 page08.svg 子模块 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		width="11.6929in" height="8.26772in" viewBox="0 0 841.89 595.276" xml:space="preserve" color-interpolation-filters="sRGB"
+		class="st9">
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ffffff;stroke:#4672c4;stroke-width:0.75}
+		.st2 {fill:#4672c4;font-family:黑体;font-size:1.00001em}
+		.st3 {font-family:Calibri;font-size:1em}
+		.st4 {font-size:1em}
+		.st5 {fill:#ffffff;stroke:#70ad47;stroke-width:0.75}
+		.st6 {fill:#70ad47;font-family:黑体;font-size:1.16666em}
+		.st7 {fill:#4672c4;font-family:Calibri;font-size:1.00001em}
+		.st8 {stroke:#4672c4;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st9 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<g>
+		<title>子模块</title>
+		<g id="shape1-1" transform="translate(348.661,-480.779)">
+			<title>工作表.1</title>
+			<desc>子仓库 MavLink 通信协议</desc>
+			<rect x="0" y="547.7" width="96.378" height="47.5761" class="st1"/>
+			<text x="30.19" y="560.29" class="st2">子仓库 <tspan x="27.7" dy="1.233em" class="st3">MavLink </tspan><tspan x="24.19"
+						dy="1.298em" class="st4">通信协议</tspan></text>		</g>
+		<g id="shape2-6" transform="translate(116.22,-314.646)">
+			<title>工作表.2</title>
+			<desc>上位机仓库</desc>
+			<rect x="0" y="487.559" width="266.457" height="107.717" class="st5"/>
+			<text x="98.23" y="546.08" class="st6">上位机仓库</text>		</g>
+		<g id="shape4-9" transform="translate(411.024,-314.646)">
+			<title>工作表.4</title>
+			<desc>下位机仓库</desc>
+			<rect x="0" y="487.559" width="266.457" height="107.717" class="st5"/>
+			<text x="98.23" y="546.08" class="st6">下位机仓库</text>		</g>
+		<g id="shape5-12" transform="translate(286.299,-374.786)">
+			<title>工作表.5</title>
+			<desc>Mavlink</desc>
+			<rect x="0" y="547.7" width="96.378" height="47.5761" class="st1"/>
+			<text x="28.84" y="575.09" class="st7">Mavlink</text>		</g>
+		<g id="shape6-15" transform="translate(411.024,-374.786)">
+			<title>工作表.6</title>
+			<desc>Mavlink</desc>
+			<rect x="0" y="547.7" width="96.378" height="47.5761" class="st1"/>
+			<text x="28.84" y="575.09" class="st7">Mavlink</text>		</g>
+		<g id="shape7-18" transform="translate(818.36,529.07) rotate(134.142)">
+			<title>工作表.7</title>
+			<path d="M0 595.28 L81.4 595.28" class="st8"/>
+		</g>
+		<g id="shape8-21" transform="translate(835.368,-300.077) rotate(45.8579)">
+			<title>工作表.8</title>
+			<path d="M0 595.28 L81.4 595.28" class="st8"/>
+		</g>
+	</g>
+</svg>

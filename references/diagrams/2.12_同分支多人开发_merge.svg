@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 page04.svg 2人同分支 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		width="11.6929in" height="8.26772in" viewBox="0 0 841.89 595.276" xml:space="preserve" color-interpolation-filters="sRGB"
+		class="st28">
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#70ad47;stroke:#c7c8c8;stroke-width:0.25}
+		.st2 {fill:url(#grad0-6);stroke:#61973d;stroke-width:0.75}
+		.st3 {fill:#61973d;font-family:Calibri;font-size:1.00001em}
+		.st4 {fill:none;stroke:none;stroke-width:0.25}
+		.st5 {fill:#4672c4;font-family:Calibri;font-size:1.00001em}
+		.st6 {fill:#4672c4;stroke:#c7c8c8;stroke-width:0.25}
+		.st7 {fill:url(#grad0-20);stroke:#3c63ac;stroke-width:0.75}
+		.st8 {fill:#3c63ac;font-family:Calibri;font-size:1.00001em}
+		.st9 {fill:#000000;font-family:黑体;font-size:1.00001em}
+		.st10 {font-family:Calibri;font-size:1em}
+		.st11 {fill:#4672c4;font-family:Calibri;font-size:1em}
+		.st12 {fill:#4672c4;font-size:1em}
+		.st13 {fill:url(#grad0-126);stroke:#d06d29;stroke-width:0.75}
+		.st14 {fill:#d06d29;font-family:Calibri;font-size:1.00001em}
+		.st15 {marker-end:url(#mrkr1-133);stroke:#7030a0;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st16 {fill:#7030a0;fill-opacity:1;stroke:#7030a0;stroke-opacity:1;stroke-width:0.37313432835821}
+		.st17 {fill:url(#grad0-126);stroke:#ff0000;stroke-width:0.75}
+		.st18 {fill:#4672c4;font-family:Calibri;font-size:0.499992em}
+		.st19 {stroke:#ed7d31;stroke-dasharray:1.5,3;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st20 {marker-end:url(#mrkr1-234);stroke:#ed7d31;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st21 {fill:#ed7d31;fill-opacity:1;stroke:#ed7d31;stroke-opacity:1;stroke-width:0.37313432835821}
+		.st22 {fill:#4672c4;font-family:黑体;font-size:0.499992em}
+		.st23 {fill:#000000;font-family:Calibri;font-size:0.75em}
+		.st24 {fill:#92d050;font-size:1em}
+		.st25 {marker-end:url(#mrkr1-267);stroke:#ff0000;stroke-dasharray:1.5,3;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st26 {fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-opacity:1;stroke-width:0.37313432835821}
+		.st27 {fill:#ff0000;font-family:Calibri;font-size:0.499992em}
+		.st28 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient id="grad0-6" x1="0" y1="0" x2="1" y2="0" gradientTransform="rotate(60 0.5 0.5)">
+			<stop offset="0" stop-color="#ebf1e8" stop-opacity="1"/>
+			<stop offset="0.24" stop-color="#f5f8f4" stop-opacity="1"/>
+			<stop offset="0.54" stop-color="#feffff" stop-opacity="1"/>
+		</linearGradient>
+		<linearGradient id="grad0-20" x1="0" y1="0" x2="1" y2="0" gradientTransform="rotate(60 0.5 0.5)">
+			<stop offset="0" stop-color="#e8ebf4" stop-opacity="1"/>
+			<stop offset="0.24" stop-color="#f4f5f9" stop-opacity="1"/>
+			<stop offset="0.54" stop-color="#feffff" stop-opacity="1"/>
+		</linearGradient>
+		<linearGradient id="grad0-126" x1="0" y1="0" x2="1" y2="0" gradientTransform="rotate(60 0.5 0.5)">
+			<stop offset="0" stop-color="#fbece7" stop-opacity="1"/>
+			<stop offset="0.24" stop-color="#fdf5f3" stop-opacity="1"/>
+			<stop offset="0.54" stop-color="#feffff" stop-opacity="1"/>
+		</linearGradient>
+	</defs>
+	<defs id="Markers">
+		<g id="lend1">
+			<path d="M 1 -1 L 0 0 L 1 1 " style="stroke-linecap:round;stroke-linejoin:round;fill:none"/>
+		</g>
+		<marker id="mrkr1-133" class="st16" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend1" transform="scale(-2.68,-2.68) "/>
+		</marker>
+		<marker id="mrkr1-234" class="st21" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend1" transform="scale(-2.68,-2.68) "/>
+		</marker>
+		<marker id="mrkr1-267" class="st26" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend1" transform="scale(-2.68,-2.68) "/>
+		</marker>
+	</defs>
+	<g>
+		<title>2人同分支 (pull merge)</title>
+		<g id="shape1-1" transform="translate(56.6929,-514.661)">
+			<title>工作表.1</title>
+			<rect x="0" y="586.772" width="255.118" height="8.50394" class="st1"/>
+		</g>
+		<g id="shape2-3" transform="translate(77.9528,-506.157)">
+			<title>工作表.2</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st2"/>
+			<text x="6.52" y="586.12" class="st3">C1</text>		</g>
+		<g id="shape3-8" transform="translate(143.15,-506.157)">
+			<title>工作表.3</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st2"/>
+			<text x="6.52" y="586.12" class="st3">C2</text>		</g>
+		<g id="shape4-12" transform="translate(243.961,-523.165)">
+			<title>工作表.4</title>
+			<desc>origin/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="8.77" y="589.75" class="st5">origin/dev</text>		</g>
+		<g id="shape11-15" transform="translate(56.6929,-481.268)">
+			<title>工作表.11</title>
+			<rect x="0" y="586.772" width="255.118" height="8.50394" class="st6"/>
+		</g>
+		<g id="shape12-17" transform="translate(77.9528,-472.764)">
+			<title>工作表.12</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C1</text>		</g>
+		<g id="shape13-22" transform="translate(143.15,-472.764)">
+			<title>工作表.13</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C2</text>		</g>
+		<g id="shape14-26" transform="translate(243.961,-489.772)">
+			<title>工作表.14</title>
+			<desc>B/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="19.5" y="589.75" class="st5">B/dev</text>		</g>
+		<g id="shape23-29" transform="translate(56.6929,-547.26)">
+			<title>工作表.23</title>
+			<rect x="0" y="586.772" width="255.118" height="8.50394" class="st6"/>
+		</g>
+		<g id="shape24-31" transform="translate(77.9528,-538.756)">
+			<title>工作表.24</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C1</text>		</g>
+		<g id="shape25-35" transform="translate(143.15,-538.756)">
+			<title>工作表.25</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C2</text>		</g>
+		<g id="shape26-39" transform="translate(243.961,-555.764)">
+			<title>工作表.26</title>
+			<desc>A/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="19.29" y="589.75" class="st5">A/dev</text>		</g>
+		<g id="shape27-42" transform="translate(77.9528,-409.602)">
+			<title>工作表.27</title>
+			<desc>一.初始状态 A和B和远程的 dev 分支都是同步的</desc>
+			<rect x="0" y="551.334" width="214.898" height="43.9412" class="st4"/>
+			<text x="75.93" y="569.31" class="st9">一<tspan class="st10">.</tspan>初始状态 <tspan x="17.15" dy="1.331em" class="st11">A</tspan><tspan
+						class="st12">和</tspan><tspan class="st11">B</tspan><tspan class="st12">和远程的</tspan><tspan class="st11"> </tspan><tspan
+						class="st11">dev </tspan><tspan class="st12">分支都是同步的</tspan></text>		</g>
+		<g id="shape29-53" transform="translate(368.787,-515.228)">
+			<title>工作表.29</title>
+			<rect x="0" y="586.772" width="255.118" height="8.50394" class="st1"/>
+		</g>
+		<g id="shape30-55" transform="translate(390.047,-506.724)">
+			<title>工作表.30</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st2"/>
+			<text x="6.52" y="586.12" class="st3">C1</text>		</g>
+		<g id="shape31-59" transform="translate(455.244,-506.724)">
+			<title>工作表.31</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st2"/>
+			<text x="6.52" y="586.12" class="st3">C2</text>		</g>
+		<g id="shape32-63" transform="translate(556.055,-523.732)">
+			<title>工作表.32</title>
+			<desc>origin/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="8.77" y="589.75" class="st5">origin/dev</text>		</g>
+		<g id="shape33-66" transform="translate(368.787,-481.835)">
+			<title>工作表.33</title>
+			<rect x="0" y="586.772" width="255.118" height="8.50394" class="st6"/>
+		</g>
+		<g id="shape34-68" transform="translate(390.047,-473.331)">
+			<title>工作表.34</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C1</text>		</g>
+		<g id="shape35-72" transform="translate(455.244,-473.331)">
+			<title>工作表.35</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C2</text>		</g>
+		<g id="shape36-76" transform="translate(556.055,-490.338)">
+			<title>工作表.36</title>
+			<desc>B/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="19.5" y="589.75" class="st5">B/dev</text>		</g>
+		<g id="shape37-79" transform="translate(368.787,-547.827)">
+			<title>工作表.37</title>
+			<rect x="0" y="586.772" width="255.118" height="8.50394" class="st6"/>
+		</g>
+		<g id="shape38-81" transform="translate(390.047,-539.323)">
+			<title>工作表.38</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C1</text>		</g>
+		<g id="shape39-85" transform="translate(455.244,-539.323)">
+			<title>工作表.39</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C2</text>		</g>
+		<g id="shape40-89" transform="translate(556.055,-556.331)">
+			<title>工作表.40</title>
+			<desc>A/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="19.29" y="589.75" class="st5">A/dev</text>		</g>
+		<g id="shape41-92" transform="translate(354.331,-373.606)">
+			<title>工作表.41</title>
+			<desc>二.B先一步提交并推送 A和B同时开发 假如B先在自己的本地提交了C3并且推送给了远程 A在不久后也在自己的本地提交了一次...</desc>
+			<rect x="0" y="504" width="303.307" height="91.2756" class="st4"/>
+			<text x="92.87" y="521.68" class="st9">二<tspan class="st10">.B</tspan>先一步提交并推送 <tspan x="114.92" dy="1.331em"
+						class="st11">A</tspan><tspan class="st12">和</tspan><tspan class="st11">B</tspan><tspan class="st12">同时开发 </tspan><tspan
+						x="22.15" dy="1.331em" class="st12">假如</tspan><tspan class="st11">B</tspan><tspan class="st12">先在自己的本地提交了</tspan><tspan
+						class="st11">C3</tspan><tspan class="st12">并且推送给了远程 </tspan><tspan x="52.18" dy="1.331em" class="st11">A</tspan><tspan
+						class="st12">在不久后也在自己的本地提交了一次 </tspan><tspan x="4.81" dy="1.331em" class="st12">这时候</tspan><tspan
+						class="st11">A</tspan><tspan class="st12">想将自己的修改</tspan><tspan class="st11"> </tspan><tspan class="st11">push </tspan><tspan
+						class="st12">到远程</tspan><tspan class="st11">, </tspan><tspan class="st12">肯定是不会成功的</tspan></text>		</g>
+		<g id="shape42-115" transform="translate(517.93,-506.779)">
+			<title>工作表.42</title>
+			<desc>C3</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st2"/>
+			<text x="6.52" y="586.12" class="st3">C3</text>		</g>
+		<g id="shape43-119" transform="translate(517.93,-473.386)">
+			<title>工作表.43</title>
+			<desc>C3</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C3</text>		</g>
+		<g id="shape44-123" transform="translate(517.93,-539.323)">
+			<title>工作表.44</title>
+			<desc>C4</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st13"/>
+			<text x="6.52" y="586.12" class="st14">C4</text>		</g>
+		<g id="shape46-128" transform="translate(-64.4937,91.7826) rotate(-89.5577)">
+			<title>工作表.46</title>
+			<path d="M0 595.28 L7.88 595.28" class="st15"/>
+		</g>
+		<g id="shape47-134" transform="translate(57.4725,-287.858)">
+			<title>工作表.47</title>
+			<rect x="0" y="586.772" width="568.205" height="8.50394" class="st1"/>
+		</g>
+		<g id="shape48-136" transform="translate(78.7323,-279.354)">
+			<title>工作表.48</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st2"/>
+			<text x="6.52" y="586.12" class="st3">C1</text>		</g>
+		<g id="shape49-140" transform="translate(143.929,-279.354)">
+			<title>工作表.49</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st2"/>
+			<text x="6.52" y="586.12" class="st3">C2</text>		</g>
+		<g id="shape50-144" transform="translate(556.409,-296.394)">
+			<title>工作表.50</title>
+			<desc>origin/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="8.77" y="589.75" class="st5">origin/dev</text>		</g>
+		<g id="shape51-147" transform="translate(57.4725,-254.465)">
+			<title>工作表.51</title>
+			<rect x="0" y="586.772" width="568.205" height="8.50394" class="st6"/>
+		</g>
+		<g id="shape52-149" transform="translate(78.7323,-245.961)">
+			<title>工作表.52</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C1</text>		</g>
+		<g id="shape53-153" transform="translate(143.929,-245.961)">
+			<title>工作表.53</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C2</text>		</g>
+		<g id="shape54-157" transform="translate(556.409,-263)">
+			<title>工作表.54</title>
+			<desc>B/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="19.5" y="589.75" class="st5">B/dev</text>		</g>
+		<g id="shape55-160" transform="translate(57.4725,-320.457)">
+			<title>工作表.55</title>
+			<rect x="0" y="586.772" width="568.205" height="8.50394" class="st6"/>
+		</g>
+		<g id="shape56-162" transform="translate(78.7323,-311.953)">
+			<title>工作表.56</title>
+			<desc>C1</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C1</text>		</g>
+		<g id="shape57-166" transform="translate(143.929,-311.953)">
+			<title>工作表.57</title>
+			<desc>C2</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C2</text>		</g>
+		<g id="shape58-170" transform="translate(198.425,-147.118)">
+			<title>工作表.58</title>
+			<desc>三.A合并新修改后重新push A首先需要拉取最新的修改 git pull 会自动尝试merge (如果有冲突需要手动解决...</desc>
+			<rect x="0" y="504" width="303.307" height="91.2756" class="st4"/>
+			<text x="80.86" y="521.68" class="st9">三<tspan class="st10">.A</tspan>合并新修改后重新<tspan class="st10">push </tspan><tspan
+						x="82.18" dy="1.331em" class="st11">A</tspan><tspan class="st12">首先需要拉取最新的修改 </tspan><tspan x="17"
+						dy="1.331em" class="st11">git pull </tspan><tspan class="st12">会自动尝试</tspan><tspan class="st11">merge (</tspan><tspan
+						class="st12">如果有冲突需要手动解决</tspan><tspan class="st11">) </tspan><tspan x="12.73" dy="1.331em" class="st11">A</tspan><tspan
+						class="st12">将</tspan><tspan class="st11"> </tspan><tspan class="st11">origin/dev </tspan><tspan
+						class="st12">向</tspan><tspan class="st11"> </tspan><tspan class="st11">A/dev </tspan><tspan class="st12">合并并且产生一个新的提交</tspan><tspan
+						class="st11">C5 </tspan><tspan x="61.91" dy="1.331em" class="st12">这样</tspan><tspan class="st11"> </tspan><tspan
+						class="st11">A </tspan><tspan class="st12">再次推送</tspan><tspan class="st11"> </tspan><tspan class="st11">dev </tspan><tspan
+						class="st12">就可以成功了</tspan></text>		</g>
+		<g id="shape59-198" transform="translate(206.615,-279.41)">
+			<title>工作表.59</title>
+			<desc>C3</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st2"/>
+			<text x="6.52" y="586.12" class="st3">C3</text>		</g>
+		<g id="shape60-202" transform="translate(206.615,-246.016)">
+			<title>工作表.60</title>
+			<desc>C3</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st7"/>
+			<text x="6.52" y="586.12" class="st8">C3</text>		</g>
+		<g id="shape62-206" transform="translate(-375.809,319.153) rotate(-89.5577)">
+			<title>工作表.62</title>
+			<path d="M0 595.28 L7.88 595.28" class="st15"/>
+		</g>
+		<g id="shape63-211" transform="translate(556.409,-328.992)">
+			<title>工作表.63</title>
+			<desc>A/dev</desc>
+			<rect x="0" y="577.023" width="67.8504" height="18.2522" class="st4"/>
+			<text x="19.29" y="589.75" class="st5">A/dev</text>		</g>
+		<g id="shape65-214" transform="translate(264.26,-311.953)">
+			<title>工作表.65</title>
+			<desc>C5</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st17"/>
+			<text x="6.52" y="586.12" class="st14">C5</text>		</g>
+		<g id="shape66-218" transform="translate(-32.098,-238.314) rotate(-26.1281)">
+			<title>工作表.66</title>
+			<path d="M0 595.28 L40.87 595.28" class="st15"/>
+		</g>
+		<g id="shape67-223" transform="translate(237.107,-299.234)">
+			<title>工作表.67</title>
+			<desc>pull (merge)</desc>
+			<rect x="0" y="589.644" width="39.8367" height="5.63199" class="st4"/>
+			<text x="5.05" y="594.26" class="st18">pull (merge)</text>		</g>
+		<g id="shape68-226" transform="translate(388.663,-274.162) rotate(21.8757)">
+			<title>工作表.68</title>
+			<path d="M0 595.28 L45.72 595.28" class="st19"/>
+		</g>
+		<g id="shape69-229" transform="translate(169.809,-324.653)">
+			<title>工作表.69</title>
+			<path d="M0 595.28 L93.78 595.28" class="st20"/>
+		</g>
+		<g id="shape61-235" transform="translate(206.615,-311.953)">
+			<title>工作表.61</title>
+			<desc>C4</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st13"/>
+			<text x="6.52" y="586.12" class="st14">C4</text>		</g>
+		<g id="shape70-239" transform="translate(140.348,-305.593)">
+			<title>工作表.70</title>
+			<desc>共同祖先</desc>
+			<rect x="0" y="589.644" width="32.6742" height="5.63199" class="st4"/>
+			<text x="4.34" y="594.46" class="st22">共同祖先</text>		</g>
+		<g id="shape71-242" transform="translate(328.819,-279.354)">
+			<title>工作表.71</title>
+			<desc>C5</desc>
+			<ellipse cx="12.7559" cy="582.52" rx="12.7559" ry="12.7559" class="st17"/>
+			<text x="6.52" y="586.12" class="st14">C5</text>		</g>
+		<g id="shape72-246" transform="translate(508.269,-274.897) rotate(21.7745)">
+			<title>工作表.72</title>
+			<path d="M0 595.28 L47.33 595.28" class="st15"/>
+		</g>
+		<g id="shape73-251" transform="translate(231.944,-340.724)">
+			<title>工作表.73</title>
+			<desc>3-way merge merge commit (C3+C4)</desc>
+			<rect x="0" y="561.827" width="90.1442" height="33.4488" class="st4"/>
+			<text x="21.23" y="570.45" class="st23">3-way merge <tspan x="18.29" dy="1.2em" class="st24">merge commit </tspan><tspan
+						x="30.74" dy="1.2em" class="st24">(C3+C4)</tspan></text>		</g>
+		<g id="shape74-256" transform="translate(303.945,-308.976)">
+			<title>工作表.74</title>
+			<desc>push</desc>
+			<rect x="0" y="589.644" width="22.8288" height="5.63199" class="st4"/>
+			<text x="5.51" y="594.26" class="st18">push</text>		</g>
+		<g id="shape75-259" transform="translate(531.272,-498.935)">
+			<title>工作表.75</title>
+			<desc>push success</desc>
+			<rect x="0" y="589.644" width="40.3937" height="5.63199" class="st4"/>
+			<text x="4.49" y="594.26" class="st18">push success</text>		</g>
+		<g id="shape76-262" transform="translate(979.477,-354.557) rotate(47.3022)">
+			<title>工作表.76</title>
+			<path d="M0 595.28 L30.51 595.28" class="st25"/>
+		</g>
+		<g id="shape77-268" transform="translate(513.273,-531.496)">
+			<title>工作表.77</title>
+			<desc>push error</desc>
+			<rect x="0" y="586.01" width="34.8256" height="9.26604" class="st4"/>
+			<text x="4.62" y="592.44" class="st27">push error</text>		</g>
+	</g>
+</svg>

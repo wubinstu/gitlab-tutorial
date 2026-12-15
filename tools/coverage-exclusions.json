@@ -1,0 +1,10 @@
+[
+  {
+    "normalized": "编写百十七日期202410修订100",
+    "reason": "DOCX 页脚中的作者、日期和修订号元数据，不属于教程正文"
+  },
+  {
+    "normalized": "rejectednonfastforward",
+    "reason": "Git 错误标识在编辑修订中改写为更易读的 non-fast-forward 表述"
+  }
+]

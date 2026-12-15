@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 page02.svg 仓库的组成 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		width="11.6929in" height="8.26772in" viewBox="0 0 841.89 595.276" xml:space="preserve" color-interpolation-filters="sRGB"
+		class="st19">
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#70ad47;stroke:#c7c8c8;stroke-width:0.25}
+		.st2 {fill:#feffff;font-family:黑体;font-size:1.33333em}
+		.st3 {fill:#4672c4;stroke:#c7c8c8;stroke-width:0.25}
+		.st4 {fill:#7030a0;stroke:#c7c8c8;stroke-width:0.25}
+		.st5 {fill:#007f7f;stroke:#c7c8c8;stroke-width:0.25}
+		.st6 {stroke:#4672c4;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+		.st7 {marker-end:url(#mrkr13-30);stroke:#7030a0;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st8 {fill:#7030a0;fill-opacity:1;stroke:#7030a0;stroke-opacity:1;stroke-width:0.28409090909091}
+		.st9 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
+		.st10 {fill:#3c63ac;font-family:Calibri;font-size:1.00001em}
+		.st11 {font-family:黑体;font-size:1em}
+		.st12 {marker-start:url(#mrkr5-53);stroke:#7030a0;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st13 {font-size:1em;font-weight:bold}
+		.st14 {marker-start:url(#mrkr5-64);stroke:#7b7b7b;stroke-dasharray:1,2;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st15 {fill:#7b7b7b;fill-opacity:1;stroke:#7b7b7b;stroke-opacity:1;stroke-width:0.28409090909091}
+		.st16 {fill:#ff0000;font-family:Calibri;font-size:1.00001em}
+		.st17 {font-size:1em}
+		.st18 {marker-start:url(#mrkr13-99);stroke:#7030a0;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st19 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr13-30" class="st8" refX="-10.56" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-3.52,-3.52) "/>
+		</marker>
+		<g id="lend5">
+			<path d="M 2 1 L 0 0 L 1.98117 -0.993387 C 1.67173 -0.364515 1.67301 0.372641 1.98465 1.00043 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr5-53" class="st8" refX="5.8" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(3.52) "/>
+		</marker>
+		<marker id="mrkr5-64" class="st15" refX="5.8" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(3.52) "/>
+		</marker>
+		<marker id="mrkr13-99" class="st8" refX="10.2" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(3.52) "/>
+		</marker>
+	</defs>
+	<g>
+		<title>仓库的组成</title>
+		<g id="shape1-1" transform="translate(79.3701,-467.717)">
+			<title>工作表.1</title>
+			<desc>工作区</desc>
+			<rect x="0" y="535.748" width="119.055" height="59.5276" class="st1"/>
+			<text x="35.53" y="570.84" class="st2">工作区</text>		</g>
+		<g id="shape2-4" transform="translate(266.457,-467.717)">
+			<title>工作表.2</title>
+			<desc>暂存区</desc>
+			<rect x="0" y="535.748" width="119.055" height="59.5276" class="st3"/>
+			<text x="35.53" y="570.84" class="st2">暂存区</text>		</g>
+		<g id="shape3-7" transform="translate(453.543,-467.717)">
+			<title>工作表.3</title>
+			<desc>本地仓库</desc>
+			<rect x="0" y="535.748" width="119.055" height="59.5276" class="st4"/>
+			<text x="27.53" y="570.84" class="st2">本地仓库</text>		</g>
+		<g id="shape4-10" transform="translate(640.63,-467.717)">
+			<title>工作表.4</title>
+			<desc>远程仓库</desc>
+			<rect x="0" y="535.748" width="119.055" height="59.5276" class="st5"/>
+			<text x="27.53" y="570.84" class="st2">远程仓库</text>		</g>
+		<g id="shape5-13" transform="translate(734.173,127.559) rotate(90)">
+			<title>工作表.5</title>
+			<path d="M0 595.28 L408.19 595.28" class="st6"/>
+		</g>
+		<g id="shape6-16" transform="translate(921.26,127.559) rotate(90)">
+			<title>工作表.6</title>
+			<path d="M0 595.28 L408.19 595.28" class="st6"/>
+		</g>
+		<g id="shape7-19" transform="translate(1108.35,127.559) rotate(90)">
+			<title>工作表.7</title>
+			<path d="M0 595.28 L408.19 595.28" class="st6"/>
+		</g>
+		<g id="shape8-22" transform="translate(1295.43,127.559) rotate(90)">
+			<title>工作表.8</title>
+			<path d="M0 595.28 L408.19 595.28" class="st6"/>
+		</g>
+		<g id="shape9-25" transform="translate(138.898,-430.866)">
+			<title>工作表.9</title>
+			<desc>add</desc>
+			<path d="M0 595.28 L175.55 595.28" class="st7"/>
+			<rect x="83.8748" y="588.076" width="18.3576" height="14.4001" class="st9"/>
+			<text x="83.87" y="598.88" class="st10">add</text>		</g>
+		<g id="shape11-33" transform="translate(326.964,-430.866)">
+			<title>工作表.11</title>
+			<desc>commit</desc>
+			<path d="M0 595.28 L175.55 595.28" class="st7"/>
+			<rect x="74.3796" y="588.076" width="37.3483" height="14.4001" class="st9"/>
+			<text x="74.38" y="598.88" class="st10">commit</text>		</g>
+		<g id="shape12-40" transform="translate(143.662,-402.501) rotate(0.458624)">
+			<title>工作表.12</title>
+			<desc>commit -a (不包含新增的未跟踪的文件)</desc>
+			<path d="M0 595.28 L362.49 595.28" class="st7"/>
+			<rect x="84.7889" y="587.288" width="203.474" height="15.9752" class="st9"/>
+			<text x="84.79" y="599.27" class="st10">commit -a (<tspan class="st11">不包含新增的未跟踪的文件</tspan>)</text>		</g>
+		<g id="shape14-48" transform="translate(138.898,-370.205)">
+			<title>工作表.14</title>
+			<desc>reset HEAD/restore --staged</desc>
+			<path d="M5.8 595.28 L6.16 595.28 L186.11 595.28" class="st12"/>
+			<rect x="23.5728" y="588.076" width="138.962" height="14.4001" class="st9"/>
+			<text x="23.57" y="598.88" class="st10">reset HEAD/<tspan class="st13">restore </tspan><tspan class="st13">--</tspan><tspan
+						class="st13">staged</tspan></text>		</g>
+		<g id="shape15-59" transform="translate(326.964,-370.205)">
+			<title>工作表.15</title>
+			<desc>reset --soft (撤销commit)</desc>
+			<path d="M5.8 595.28 L6.16 595.28 L186.11 595.28" class="st14"/>
+			<rect x="30.5835" y="587.288" width="124.94" height="15.9752" class="st9"/>
+			<text x="30.58" y="599.27" class="st16">reset --soft (<tspan class="st11">撤销</tspan>commit)</text>		</g>
+		<g id="shape16-68" transform="translate(143.662,-335.279) rotate(0.458624)">
+			<title>工作表.16</title>
+			<desc>checkout (回退版本)</desc>
+			<path d="M5.8 595.28 L6.16 595.28 L373.05 595.28" class="st12"/>
+			<rect x="135.265" y="587.288" width="102.522" height="15.9752" class="st9"/>
+			<text x="135.26" y="599.27" class="st10">checkout (<tspan class="st11">回退版本</tspan>)</text>		</g>
+		<g id="shape17-76" transform="translate(138.898,-286.704) rotate(1.08476E-07)">
+			<title>工作表.17</title>
+			<desc>reset --hard (撤销commit, 危险操作!!) (可能永久丢失未提交的修改)</desc>
+			<path d="M5.8 595.28 L6.16 595.28 L373.04 595.28" class="st14"/>
+			<rect x="91.3689" y="579.3" width="190.302" height="31.9504" class="st9"/>
+			<text x="91.37" y="591.28" class="st16">reset --hard (<tspan class="st11">撤销</tspan>commit, <tspan class="st11">危险操作</tspan>!!) <tspan
+						x="110.88" dy="1.331em" class="st17">(</tspan><tspan class="st11">可能永久丢失未提交的修改</tspan>)</text>		</g>
+		<g id="shape18-87" transform="translate(513.071,-257.953)">
+			<title>工作表.18</title>
+			<desc>push</desc>
+			<path d="M0 595.28 L175.55 595.28" class="st7"/>
+			<rect x="81.2499" y="588.076" width="23.6077" height="14.4001" class="st9"/>
+			<text x="81.25" y="598.88" class="st10">push</text>		</g>
+		<g id="shape19-94" transform="translate(513.071,-221.102)">
+			<title>工作表.19</title>
+			<desc>fetch/clone</desc>
+			<path d="M10.2 595.28 L10.56 595.28 L186.11 595.28" class="st18"/>
+			<rect x="65.0045" y="588.076" width="56.0984" height="14.4001" class="st9"/>
+			<text x="65" y="598.88" class="st10">fetch/clone</text>		</g>
+		<g id="shape20-102" transform="translate(140.031,-180)">
+			<title>工作表.20</title>
+			<desc>pull (相当于 fetch + merge)</desc>
+			<path d="M5.8 595.28 L6.16 595.28 L560.13 595.28" class="st12"/>
+			<rect x="212.756" y="587.288" width="134.614" height="15.9752" class="st9"/>
+			<text x="212.76" y="599.27" class="st10">pull (<tspan class="st11">相当于</tspan> fetch + merge)</text>		</g>
+	</g>
+</svg>

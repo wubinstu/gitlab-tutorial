@@ -1,0 +1,5 @@
+/build/
+__pycache__/
+*.bundle.lock
+.DS_Store
+Thumbs.db
